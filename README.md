@@ -174,69 +174,44 @@ Data Flow
 <img src="assets/flow.svg" width="100%" alt="Data flow diagram: parse arguments, validate, read frames, then view the tags or edit through a temporary file">
 <img src="assets/divider.svg" width="100%" alt="">
 
-How to Run
-Compile
+## How to Run
+
+### Compile
+```bash
 make
+```
 
-View Metadata
-./mp3.exe -v sample.mp3
+### View Metadata
+```bash
+./a.out -v sample.mp3
+```
 
-Edit Metadata
-./mp3.exe -e -t "New Title" sample.mp3
+### Edit Metadata
+```bash
+./a.out -e -t "New Title" sample.mp3
+./a.out -e -a "Artist Name" sample.mp3
+./a.out -e -A "Album Name" sample.mp3
+./a.out -e -y "2025" sample.mp3
+./a.out -e -m "Genre" sample.mp3
+./a.out -e -c "Comments" sample.mp3
+```
 
-./mp3.exe -e -a "Artist Name" sample.mp3
+### Available Options
 
-./mp3.exe -e -A "Album Name" sample.mp3
+| Option | Field |
+|---|---|
+| `-t` | Title |
+| `-a` | Artist |
+| `-A` | Album |
+| `-y` | Year |
+| `-m` | Genre |
+| `-c` | Comments |
 
-./mp3.exe -e -y "2025" sample.mp3
-
-./mp3.exe -e -m "Genre" sample.mp3
-
-./mp3.exe -e -c "Comments" sample.mp3
-
-
-Available Options
-
-
-
-Option
-Field
-
-
-
-
--t
-Title
-
-
--a
-Artist
-
-
--A
-Album
-
-
--y
-Year
-
-
--m
-Genre
-
-
--c
-Comments
-
-
-
-
-`-c`	Comments
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## Learning Outcomes
 
-<img src="assets/outcomes.svg" width="100%" alt="Numbered list of learning outcomes">
+<img src="assets/outcomes.svg" width="100%" alt="Learning outcomes">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
