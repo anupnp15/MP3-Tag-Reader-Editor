@@ -14,11 +14,20 @@ MP3 Tag Reader and Editor is a lightweight command-line application written in C
 <img src="assets/terminal.svg" width="100%" alt="Illustrative terminal session showing the view command and an edit command for sample.mp3">
 <img src="assets/divider.svg" width="100%" alt="">
 Why This Project
-<img src="assets/why.svg" width="100%" alt="Three cards: the problem the project solves, why it was built, and where it can be used">
+<img src="assets/why.svg" width="100%" alt="Six cards: the problem, why it was built, how it solves it, what it offers, where it can be used, and its scope">
+In short, the project removes the need for a media player or tag library when you only want to read or change a few MP3 fields. It does this by working on the ID3v2.3 tag bytes directly, which also makes it a practical way to learn how MP3 metadata is laid out and how binary files are handled in C.
+<img src="assets/divider.svg" width="100%" alt="">
+How It Works
+1. Validation
+<img src="assets/how-validation.svg" width="100%" alt="Step 1, validation: the MP3 file and its ID3v2.3 header are checked">
+2. Reading
+<img src="assets/how-reading.svg" width="100%" alt="Step 2, reading: metadata is read from predefined frames such as TIT2 and TPE1">
+3. Editing
+<img src="assets/how-editing.svg" width="100%" alt="Step 3, editing: temporary file, update tag, copy remaining data, replace original">
 <img src="assets/divider.svg" width="100%" alt="">
 Core Logic
 <details>
-<summary>Show the simplified core logic (C)</summary>
+<summary>Show the simplified tag-reading logic (C)</summary>
 The excerpt below is simplified to show the idea. It is not the full source code.
 ```c
 #include <stdio.h>
@@ -78,6 +87,14 @@ int view_tags(const char *path)
     return 0;
 }
 
+```
+</details>
+<details>
+<summary>Show the simplified tag-editing logic (C)</summary>
+This excerpt is also simplified. It outlines the four editing steps and is not the full source code.
+```c
+#include <stdio.h>
+
 int edit_tag(const char *path, const char *frame_id, const char *text)
 {
     FILE *src = fopen(path, "rb");
@@ -99,6 +116,50 @@ int edit_tag(const char *path, const char *frame_id, const char *text)
 <img src="assets/divider.svg" width="100%" alt="">
 Features
 <img src="assets/features.svg" width="100%" alt="Feature cards: view metadata, edit tags, ID3v2.3 validation, binary-level access, temporary-file edits, command-line interface">
+<img src="assets/divider.svg" width="100%" alt="">
+Usage
+Each command below is shown on its own. Replace `sample.mp3` with your file.
+View Metadata
+<img src="assets/usage-view.svg" width="100%" alt="Animated terminal typing ./a.out -v sample.mp3">
+```bash
+./a.out -v sample.mp3
+```
+<img src="assets/divider.svg" width="100%" alt="">
+Edit Title
+<img src="assets/usage-title.svg" width="100%" alt="Animated terminal typing ./a.out -e -t "New Title" sample.mp3">
+```bash
+./a.out -e -t "New Title" sample.mp3
+```
+<img src="assets/divider.svg" width="100%" alt="">
+Edit Artist
+<img src="assets/usage-artist.svg" width="100%" alt="Animated terminal typing ./a.out -e -a "Artist Name" sample.mp3">
+```bash
+./a.out -e -a "Artist Name" sample.mp3
+```
+<img src="assets/divider.svg" width="100%" alt="">
+Edit Album
+<img src="assets/usage-album.svg" width="100%" alt="Animated terminal typing ./a.out -e -A "Album Name" sample.mp3">
+```bash
+./a.out -e -A "Album Name" sample.mp3
+```
+<img src="assets/divider.svg" width="100%" alt="">
+Edit Year
+<img src="assets/usage-year.svg" width="100%" alt="Animated terminal typing ./a.out -e -y "2025" sample.mp3">
+```bash
+./a.out -e -y "2025" sample.mp3
+```
+<img src="assets/divider.svg" width="100%" alt="">
+Edit Genre
+<img src="assets/usage-genre.svg" width="100%" alt="Animated terminal typing ./a.out -e -m "Genre" sample.mp3">
+```bash
+./a.out -e -m "Genre" sample.mp3
+```
+<img src="assets/divider.svg" width="100%" alt="">
+Edit Comments
+<img src="assets/usage-comments.svg" width="100%" alt="Animated terminal typing ./a.out -e -c "Comments" sample.mp3">
+```bash
+./a.out -e -c "Comments" sample.mp3
+```
 <img src="assets/divider.svg" width="100%" alt="">
 Technologies
 <img src="assets/tech.svg" width="100%" alt="Technologies: C, ID3v2.3, MP3, and the C concepts used in the project">
