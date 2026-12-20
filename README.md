@@ -1,13 +1,6 @@
 <p align="center">
   <img src="assets/banner.svg" width="100%" alt="MP3 Tag Reader and Editor banner: a command-line ID3v2.3 metadata tool written in C, by ANOOP N P">
 </p>
-<p align="center">
-  <a href="https://github.com/anupnp15/MP3-Tag-Reader-Editor">Source Code</a>
-  &nbsp;&bull;&nbsp;
-  <a href="#how-to-run">Compile and Run</a>
-  &nbsp;&bull;&nbsp;
-  <a href="https://github.com/anupnp15">Author</a>
-</p>
 <img src="assets/divider.svg" width="100%" alt="">
 Overview
 MP3 Tag Reader and Editor is a lightweight command-line application written in C that reads and edits MP3 metadata using the ID3v2.3 standard. It works directly on the binary file, without external libraries, to show low-level file handling and metadata manipulation.
