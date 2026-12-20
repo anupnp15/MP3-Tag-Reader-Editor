@@ -179,15 +179,15 @@ Compile
 make
 
 View Metadata
-./a.out -v sample.mp3
+./mp3.exe -v sample.mp3
 
 Edit Metadata
-./a.out -e -t "New Title" sample.mp3
-./a.out -e -a "Artist Name" sample.mp3
-./a.out -e -A "Album Name" sample.mp3
-./a.out -e -y "2025" sample.mp3
-./a.out -e -m "Genre" sample.mp3
-./a.out -e -c "Comments" sample.mp3
+./mp3.exe -e -t "New Title" sample.mp3
+./mp3.exe -e -a "Artist Name" sample.mp3
+./mp3.exe -e -A "Album Name" sample.mp3
+./mp3.exe -e -y "2025" sample.mp3
+./mp3.exe -e -m "Genre" sample.mp3
+./mp3.exe -e -c "Comments" sample.mp3
 
 Available Options
 
