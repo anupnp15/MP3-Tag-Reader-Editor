@@ -120,45 +120,45 @@ Features
 Usage
 Each command below is shown on its own. Replace `sample.mp3` with your file.
 View Metadata
-<img src="assets/usage-view.svg" width="100%" alt="Animated terminal typing ./a.out -v sample.mp3">
+<img src="assets/usage-view.svg" width="100%" alt="Animated terminal typing ./mp3.exe -v sample.mp3">
 ```bash
-./a.out -v sample.mp3
+./mp3.exe -v sample.mp3
 ```
 <img src="assets/divider.svg" width="100%" alt="">
 Edit Title
-<img src="assets/usage-title.svg" width="100%" alt="Animated terminal typing ./a.out -e -t "New Title" sample.mp3">
+<img src="assets/usage-title.svg" width="100%" alt="Animated terminal typing ./mp3.exe -e -t "New Title" sample.mp3">
 ```bash
-./a.out -e -t "New Title" sample.mp3
+./mp3.exe -e -t "New Title" sample.mp3
 ```
 <img src="assets/divider.svg" width="100%" alt="">
 Edit Artist
-<img src="assets/usage-artist.svg" width="100%" alt="Animated terminal typing ./a.out -e -a "Artist Name" sample.mp3">
+<img src="assets/usage-artist.svg" width="100%" alt="Animated terminal typing ./mp3.exe -e -a "Artist Name" sample.mp3">
 ```bash
-./a.out -e -a "Artist Name" sample.mp3
+./mp3.exe -e -a "Artist Name" sample.mp3
 ```
 <img src="assets/divider.svg" width="100%" alt="">
 Edit Album
-<img src="assets/usage-album.svg" width="100%" alt="Animated terminal typing ./a.out -e -A "Album Name" sample.mp3">
+<img src="assets/usage-album.svg" width="100%" alt="Animated terminal typing ./mp3.exe -e -A "Album Name" sample.mp3">
 ```bash
-./a.out -e -A "Album Name" sample.mp3
+./mp3.exe -e -A "Album Name" sample.mp3
 ```
 <img src="assets/divider.svg" width="100%" alt="">
 Edit Year
-<img src="assets/usage-year.svg" width="100%" alt="Animated terminal typing ./a.out -e -y "2025" sample.mp3">
+<img src="assets/usage-year.svg" width="100%" alt="Animated terminal typing ./mp3.exe -e -y "2025" sample.mp3">
 ```bash
-./a.out -e -y "2025" sample.mp3
+./mp3.exe -e -y "2025" sample.mp3
 ```
 <img src="assets/divider.svg" width="100%" alt="">
 Edit Genre
-<img src="assets/usage-genre.svg" width="100%" alt="Animated terminal typing ./a.out -e -m "Genre" sample.mp3">
+<img src="assets/usage-genre.svg" width="100%" alt="Animated terminal typing ./mp3.exe -e -m "Genre" sample.mp3">
 ```bash
-./a.out -e -m "Genre" sample.mp3
+./mp3.exe -e -m "Genre" sample.mp3
 ```
 <img src="assets/divider.svg" width="100%" alt="">
 Edit Comments
-<img src="assets/usage-comments.svg" width="100%" alt="Animated terminal typing ./a.out -e -c "Comments" sample.mp3">
+<img src="assets/usage-comments.svg" width="100%" alt="Animated terminal typing ./mp3.exe -e -c "Comments" sample.mp3">
 ```bash
-./a.out -e -c "Comments" sample.mp3
+./mp3.exe -e -c "Comments" sample.mp3
 ```
 <img src="assets/divider.svg" width="100%" alt="">
 Technologies
@@ -173,34 +173,67 @@ Project Structure
 Data Flow
 <img src="assets/flow.svg" width="100%" alt="Data flow diagram: parse arguments, validate, read frames, then view the tags or edit through a temporary file">
 <img src="assets/divider.svg" width="100%" alt="">
-How to Run
-```bash
-make
-./mp3.exe
-```
 
-# View metadata
+How to Run
+Compile
+make
+
+View Metadata
 ./a.out -v sample.mp3
 
-# Edit metadata
+Edit Metadata
 ./a.out -e -t "New Title" sample.mp3
 ./a.out -e -a "Artist Name" sample.mp3
 ./a.out -e -A "Album Name" sample.mp3
 ./a.out -e -y "2025" sample.mp3
 ./a.out -e -m "Genre" sample.mp3
 ./a.out -e -c "Comments" sample.mp3
-```
-Option	Field
-`-t`	Title
-`-a`	Artist
-`-A`	Album
-`-y`	Year
-`-m`	Genre
+
+Available Options
+
+
+
+Option
+Field
+
+
+
+
+-t
+Title
+
+
+-a
+Artist
+
+
+-A
+Album
+
+
+-y
+Year
+
+
+-m
+Genre
+
+
+-c
+Comments
+
+
+
+
 `-c`	Comments
 <img src="assets/divider.svg" width="100%" alt="">
-Learning Outcomes
+
+## Learning Outcomes
+
 <img src="assets/outcomes.svg" width="100%" alt="Numbered list of learning outcomes">
+
 <img src="assets/divider.svg" width="100%" alt="">
+
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Footer with animated waves, MP3 Tag Reader and Editor and author ANOOP N P">
+  <img src="assets/footer.svg" width="100%" alt="Footer">
 </p>
