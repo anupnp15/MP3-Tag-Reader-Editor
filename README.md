@@ -175,8 +175,9 @@ Data Flow
 <img src="assets/divider.svg" width="100%" alt="">
 How to Run
 ```bash
-# Compile
-gcc *.c
+make
+./mp3.exe
+```
 
 # View metadata
 ./a.out -v sample.mp3
