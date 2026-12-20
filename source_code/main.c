@@ -18,7 +18,7 @@ int main(int argc, char *argv[])
     if (argc < 2)
     {
         printf("ERROR: Invalid arguments\n");
-        printf("Use ./a.out --help\n");
+        printf("Use ./mp3.exe --help\n");
 
         return 1;
     }
@@ -35,14 +35,13 @@ int main(int argc, char *argv[])
          * View operation requires exactly
          * 3 arguments.
          *
-         * argv[0] -> ./a.out
-         * argv[1] -> -v
+         * argv[0] -> ./mp3.exe       * argv[1] -> -v
          * argv[2] -> mp3 filename
          */
         if (argc != 3)
         {
             printf("ERROR: Invalid arguments\n");
-            printf("Usage: ./a.out -v sample.mp3\n");
+            printf("Usage: ./mp3.exe     -v sample.mp3\n");
 
             return 1;
         }
@@ -66,8 +65,7 @@ int main(int argc, char *argv[])
          * Edit operation requires exactly
          * 5 arguments.
          *
-         * argv[0] -> ./a.out
-         * argv[1] -> -e
+         * argv[0] -> ./mp3.exe       * argv[1] -> -e
          * argv[2] -> edit option
          * argv[3] -> new data
          * argv[4] -> mp3 filename
@@ -75,7 +73,7 @@ int main(int argc, char *argv[])
         if (argc != 5)
         {
             printf("ERROR: Invalid arguments\n");
-            printf("Usage: ./a.out -e option new_data sample.mp3\n");
+            printf("Usage: ./mp3.exe     -e option new_data sample.mp3\n");
 
             return 1;
         }
@@ -136,7 +134,7 @@ int main(int argc, char *argv[])
         if (argc != 2)
         {
             printf("ERROR: Invalid arguments for help\n");
-            printf("Usage: ./a.out --help\n");
+            printf("Usage: ./mp3.exe     --help\n");
 
             return 1;
         }
@@ -147,9 +145,9 @@ int main(int argc, char *argv[])
          */
         printf("USAGE :\n");
 
-        printf("To view please pass like: ./a.out -v mp3filename\n");
+        printf("To view please pass like: ./mp3.exe -v mp3filename\n");
 
-        printf("To edit please pass like: ./a.out -e -t/-a/-A/-m/-y/-c changing_text mp3filename\n");
+        printf("To edit please pass like: ./mp3.exe -e -t/-a/-A/-m/-y/-c changing_text mp3filename\n");
 
         printf("------------------------------------------------------------------------------------\n");
     }
@@ -163,7 +161,7 @@ int main(int argc, char *argv[])
     else
     {
         printf("ERROR: Invalid option\n");
-        printf("Use ./a.out --help\n");
+        printf("Use ./mp3.exe --help\n");
 
         return 1;
     }
@@ -236,9 +234,9 @@ String processing
 
 ## 7. Usage
 View:
-./a.out -v sample.mp3
+./mp3.exe 3
 Edit:
-./a.out -e -t "New Title" sample.mp3
+./mp3.exe itle" sample.mp3
 
 ## 8. Advantages
 Simple and efficient
