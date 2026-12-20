@@ -5,16 +5,18 @@
 
 void write_size(unsigned char *size, int n)
 {
-    size[0] = (n >> 24) & 0xff;
-    size[1] = (n >> 16) & 0xff;
-    size[2] = (n >> 8) & 0xff;
-    size[3] = n & 0xff;
+    size[0] = (n >> 21) & 0x7F;
+    size[1] = (n >> 14) & 0x7F;
+    size[2] = (n >> 7)  & 0x7F;
+    size[3] = n & 0x7F;
 }
 
 int get_size(unsigned char *size)
 {
-    return ((size[0] << 24) | (size[1] << 16) |
-            (size[2] << 8) | size[3]);
+    return ((size[0] & 0x7F) << 21) |
+           ((size[1] & 0x7F) << 14) |
+           ((size[2] & 0x7F) << 7)  |
+           (size[3] & 0x7F);
 }
 
 void copy_data(FILE *fp1, FILE *fp2, int n)
